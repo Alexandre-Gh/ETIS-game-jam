@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"StartGameSession",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"StartGameSession",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
