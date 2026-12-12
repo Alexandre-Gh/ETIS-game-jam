@@ -7,3 +7,6 @@ shake_duration = shake_time;
 cam = view_camera[0];
 base_x = 0;
 base_y = 0;
+
+doesXShake = true
+doesYShake = true
