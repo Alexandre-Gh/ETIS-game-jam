@@ -35,7 +35,7 @@ if (instance_exists(obj_player)) {
 
 	rotation = clamp(rotation, -35, 35);
 	
-	var garbageScale = (global.player.collectedGarbage * 0.25)
+	var garbageScale = (global.player.collectedGarbage * 0.05)
 
 	image_xscale = (base_scale_x + garbageScale) * dir;
 	image_yscale = base_scale_y * stretch + garbageScale;
