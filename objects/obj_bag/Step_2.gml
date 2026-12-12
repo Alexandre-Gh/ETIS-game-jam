@@ -1,0 +1,45 @@
+if (instance_exists(obj_player)) {
+	var dir = sign(obj_player.image_xscale) * -1;
+
+	x = obj_player.x;
+	y = obj_player.y;
+	
+	// stretch
+	var target = 1;
+	if (obj_player._moveY < 0) {
+		target = 1.25;
+	}
+	
+	stretch_speed += (target - stretch);
+	stretch_speed *= 0.75;
+	stretch += stretch_speed;
+
+	// swing
+	var target_rotation = -obj_player._moveX * 4;
+	if (obj_player._moveX != 0 && obj_player._moveY == 0) {
+		walk_timer += 0.3;
+		target_rotation += sin(walk_timer) * 6;
+	} else {
+		walk_timer = 0;
+	}
+
+	if (obj_player._moveY < 0 && prev_moveY >= 0) {
+		rotation_speed += 10 * sign(obj_player.image_xscale);
+	}
+
+	prev_moveY = obj_player._moveY;
+
+	rotation_speed += (target_rotation - rotation) * 0.15;
+	rotation_speed *= 0.8;
+	rotation += rotation_speed;
+
+	rotation = clamp(rotation, -35, 35);
+	
+	var garbageScale = (global.player.collectedGarbage * 0.25)
+
+	image_xscale = (base_scale_x + garbageScale) * dir;
+	image_yscale = base_scale_y * stretch + garbageScale;
+	image_angle  = rotation;
+} else {
+	instance_destroy();
+}
