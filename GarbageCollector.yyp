@@ -46,6 +46,7 @@
     {"id":{"name":"LoadSettings","path":"scripts/LoadSettings/LoadSettings.yy",},},
     {"id":{"name":"Loop","path":"scripts/Loop/Loop.yy",},},
     {"id":{"name":"Music","path":"scripts/Music/Music.yy",},},
+    {"id":{"name":"PlaySound","path":"scripts/PlaySound/PlaySound.yy",},},
     {"id":{"name":"RandomPointInRect","path":"scripts/RandomPointInRect/RandomPointInRect.yy",},},
     {"id":{"name":"SaveSettings","path":"scripts/SaveSettings/SaveSettings.yy",},},
     {"id":{"name":"StartGameSession","path":"scripts/StartGameSession/StartGameSession.yy",},},
