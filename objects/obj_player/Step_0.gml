@@ -17,7 +17,7 @@ var _targetX = h * _maxSpeed;
 var _accel = (h != 0) ? _acc : _dec;
 _moveX = Approach(_moveX, _targetX, _accel);
 
-//_moveX = lengthdir_x(GetMovePerSecond(inputMagnitude * currentSpeed), inputDirection);
+
 
 _moveX = clamp(_moveX, -_maxSpeed, _maxSpeed)
 
@@ -32,6 +32,10 @@ var collisionArrayY = move_and_collide(0, _moveY, obj_wall);
 if array_length(collisionArrayY) != 0 and place_meeting(x, y + _moveY, obj_wall) {
 	_moveY = 0;
 }
+if (array_length(collisionArrayX)) {
+	_moveX = 0;
+}
+
 //allow jump
 if (place_meeting(x, y + 1, obj_wall)) {
 	_canJump = true
