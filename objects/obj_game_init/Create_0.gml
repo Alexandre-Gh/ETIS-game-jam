@@ -4,7 +4,7 @@ global.flash_instance = noone
 
 var sx = 640;
 var sy = 480;
-global.battle = {
+global.screen = {
     size_x : sx,
     size_y : sy,
     center      : { x : sx * 0.5, y : sy * 0.5 },
@@ -20,6 +20,7 @@ global.battle = {
 
 global.level_score = 0;      // points earned during current level
 global.enemies_killed = 0;   // enemies destroyed this level
+global.currentTimer = 0
 
 global.tm_sources = {};
 global.tm_next_id = 0;
