@@ -4,7 +4,7 @@ function CameraShake(_time,  _magnitude, xShake = true, yShake = true){
 		return	
 	}
 	// Find controller
-	with (obj_camera_shake_controller) {
+	with (obj_camera) {
 		doesXShake = xShake;
 		doesYShake = yShake;
 	    shake_time = max(shake_time, _time);

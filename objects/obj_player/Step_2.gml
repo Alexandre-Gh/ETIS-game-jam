@@ -1,0 +1,1 @@
+CameraPlace(x, 300)

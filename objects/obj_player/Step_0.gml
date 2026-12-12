@@ -13,7 +13,6 @@ if (h != 0) {
 inputDirection = point_direction(0, 0, h, 0)
 inputMagnitude = (h != 0)
 
-
 var _targetX = h * _maxSpeed;
 var _accel = (h != 0) ? _acc : _dec;
 _moveX = Approach(_moveX, _targetX, _accel);
