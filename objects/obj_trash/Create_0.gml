@@ -10,3 +10,5 @@ spin_friction = 0.98;
 roll_factor = 5;
 
 spawn_time = current_time;
+
+sprite_index = choose(spr_trash_can, spr_trash_apple, spr_trash_paper);

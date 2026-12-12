@@ -1,0 +1,1 @@
+LoopStop(shoot_ring)

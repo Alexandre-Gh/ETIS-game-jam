@@ -15,7 +15,7 @@ if (keyJump) {
 h = keyRight - keyLeft;
 
 _jumpHeight = clamp(18 - (global.player.collectedGarbage * 13 / 100), 13, 18)
-_maxSpeed = clamp(12 - (global.player.collectedGarbage * 8 / 30), 6, 12)
+_maxSpeed = clamp(12 - (global.player.collectedGarbage * 8 / 45), 6, 12)
 
 
 if (h != 0) {
