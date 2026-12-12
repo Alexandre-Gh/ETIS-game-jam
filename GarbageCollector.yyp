@@ -11,6 +11,7 @@
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"Fonts","folderPath":"folders/Fonts.yy","name":"Fonts","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Sound","folderPath":"folders/Sound.yy","name":"Sound","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"HUD","folderPath":"folders/Objects/HUD.yy","name":"HUD","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -57,6 +58,7 @@
     {"id":{"name":"RandomPointInRect","path":"scripts/RandomPointInRect/RandomPointInRect.yy",},},
     {"id":{"name":"SaveSettings","path":"scripts/SaveSettings/SaveSettings.yy",},},
     {"id":{"name":"StartGameSession","path":"scripts/StartGameSession/StartGameSession.yy",},},
+    {"id":{"name":"snd_car_horn","path":"sounds/snd_car_horn/snd_car_horn.yy",},},
     {"id":{"name":"spr_note","path":"sprites/spr_note/spr_note.yy",},},
     {"id":{"name":"spr_player_idle","path":"sprites/spr_player_idle/spr_player_idle.yy",},},
     {"id":{"name":"spr_testplayer","path":"sprites/spr_testplayer/spr_testplayer.yy",},},
