@@ -1,5 +1,8 @@
 if (instance_exists(obj_player)) {
 	var dir = sign(obj_player.image_xscale) * -1;
+	
+	var garbage = global.player.collectedGarbage;
+	var base_rotation = lerp(0, 75, clamp(garbage / 50, 0, 1));
 
 	x = obj_player.x;
 	y = obj_player.y;
@@ -15,7 +18,7 @@ if (instance_exists(obj_player)) {
 	stretch += stretch_speed;
 
 	// swing
-	var target_rotation = -obj_player._moveX * 4;
+	var target_rotation = -obj_player._moveX * 2;
 	if (obj_player._moveX != 0 && obj_player._moveY == 0) {
 		walk_timer += 0.3;
 		target_rotation += sin(walk_timer) * 6;
@@ -24,7 +27,7 @@ if (instance_exists(obj_player)) {
 	}
 
 	if (obj_player._moveY < 0 && prev_moveY >= 0) {
-		rotation_speed += 10 * sign(obj_player.image_xscale);
+		rotation_speed += 2 * sign(obj_player.image_xscale);
 	}
 
 	prev_moveY = obj_player._moveY;
@@ -33,13 +36,13 @@ if (instance_exists(obj_player)) {
 	rotation_speed *= 0.8;
 	rotation += rotation_speed;
 
-	rotation = clamp(rotation, -35, 35);
+	rotation = clamp(rotation, -15, 15);
 	
 	var garbageScale = (global.player.collectedGarbage * 0.05)
 
 	image_xscale = (base_scale_x + garbageScale) * dir;
 	image_yscale = base_scale_y * stretch + garbageScale;
-	image_angle  = rotation;
+	image_angle = (dir * base_rotation) + rotation;
 } else {
 	instance_destroy();
 }

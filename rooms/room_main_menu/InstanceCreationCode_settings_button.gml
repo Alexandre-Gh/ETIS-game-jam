@@ -1,0 +1,2 @@
+label = "Settings";
+action = "setting";

@@ -1,0 +1,2 @@
+label = "Flashing";
+setting = "flash";

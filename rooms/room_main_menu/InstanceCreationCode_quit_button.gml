@@ -1,0 +1,2 @@
+label = "Quit";
+action = "quit";
