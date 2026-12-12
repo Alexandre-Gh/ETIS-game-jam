@@ -29,6 +29,9 @@ _isGrounded = false
 _canJump = false
 _coyoteTime = 0.3;
 
+_jumpBufferTime = 0.15;
+_jumpBufferTimer = 0;
+
 _coyoteTimeTimer = time_source_create(
     time_source_game,
     _coyoteTime,
