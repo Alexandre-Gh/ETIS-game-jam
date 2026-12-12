@@ -7,3 +7,6 @@ rotation = image_angle;
 rotation_speed = 0;
 walk_timer = 0;
 prev_move_y = 0;
+
+smooth_dir = 1;
+flip_progress = 1;

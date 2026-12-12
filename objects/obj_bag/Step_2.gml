@@ -1,18 +1,18 @@
 if (instance_exists(obj_player)) {
 	var dir = sign(obj_player.image_xscale) * -1;
-	
+
 	var garbage = global.player.collectedGarbage;
 	var base_rotation = lerp(0, 75, clamp(garbage / 50, 0, 1));
 
 	x = obj_player.x;
 	y = obj_player.y;
-	
+
 	// stretch
 	var target = 1;
 	if (obj_player._moveY < 0) {
 		target = 1.25;
 	}
-	
+
 	stretch_speed += (target - stretch);
 	stretch_speed *= 0.75;
 	stretch += stretch_speed;
@@ -37,14 +37,14 @@ if (instance_exists(obj_player)) {
 	rotation += rotation_speed;
 
 	rotation = clamp(rotation, -15, 15);
-	
-	var garbageScale = (global.player.collectedGarbage * 0.05)
 
-	image_xscale = (base_scale_x + garbageScale) * dir;
+	var garbageScale = (global.player.collectedGarbage * 0.05);
+
+	// smooth flip using image_xscale
+	image_xscale = lerp(image_xscale, (base_scale_x + garbageScale) * dir, 0.15);
 	image_yscale = base_scale_y * stretch + garbageScale;
 	image_angle = (dir * base_rotation) + rotation;
-	
-	
+
 	// red pulse when garbage is between 50 and 100
 	if (garbage >= 20) {
 	    var intensity = clamp((garbage - 20) / 20, 0, 1);
