@@ -43,6 +43,19 @@ if (instance_exists(obj_player)) {
 	image_xscale = (base_scale_x + garbageScale) * dir;
 	image_yscale = base_scale_y * stretch + garbageScale;
 	image_angle = (dir * base_rotation) + rotation;
+	
+	
+	// red pulse when garbage is between 50 and 100
+	if (garbage >= 20) {
+	    var intensity = clamp((garbage - 20) / 20, 0, 1);
+
+	    var pulse = (sin(current_time * 0.01) + 1) * 0.5;
+	    var red_amount = pulse * intensity;
+
+	    image_blend = merge_color(c_white, c_red, red_amount);
+	} else {
+	    image_blend = c_white;
+	}
 } else {
 	instance_destroy();
 }

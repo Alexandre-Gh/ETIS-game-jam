@@ -67,6 +67,7 @@
     {"id":{"name":"PlaySound","path":"scripts/PlaySound/PlaySound.yy",},},
     {"id":{"name":"RandomPointInRect","path":"scripts/RandomPointInRect/RandomPointInRect.yy",},},
     {"id":{"name":"SaveSettings","path":"scripts/SaveSettings/SaveSettings.yy",},},
+    {"id":{"name":"SpawnParticle","path":"scripts/SpawnParticle/SpawnParticle.yy",},},
     {"id":{"name":"StartGameSession","path":"scripts/StartGameSession/StartGameSession.yy",},},
     {"id":{"name":"snd_car_horn","path":"sounds/snd_car_horn/snd_car_horn.yy",},},
     {"id":{"name":"snd_collect_trash","path":"sounds/snd_collect_trash/snd_collect_trash.yy",},},
