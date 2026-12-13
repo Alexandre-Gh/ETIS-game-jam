@@ -2,7 +2,7 @@ plane_speed = 5;
 
 var _cam = view_camera[0];
 var _cx = camera_get_view_x(_cam);
-var _cy = camera_get_view_y(_cam) - 100;
+var _cy = camera_get_view_y(_cam) - 300;
 var _cw = camera_get_view_width(_cam);
 
 PlaySound(snd_plane);
