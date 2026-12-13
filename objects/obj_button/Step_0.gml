@@ -5,7 +5,12 @@ hovered = point_in_rectangle(mouse_x, mouse_y,
 if (hovered && mouse_check_button_pressed(mb_left)) {
     switch (action) {
         case "play":
-            room_goto(room_game);
+			StartGameSession()
+			FadeOut(function()
+            {
+                room_goto(room_game);
+            });
+            
             break;
         case "quit":
             game_end();

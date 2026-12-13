@@ -10,3 +10,9 @@ prev_move_y = 0;
 
 smooth_dir = 1;
 flip_progress = 1;
+
+
+shake_duration = 0;
+shake_intensity = 0;
+shake_origin_x = x;
+shake_origin_y = y;

@@ -1,3 +1,7 @@
+
+if (_playerState != PLAYER_STATE.NORMAL) {
+	return;	
+}
 // CheckInput
 var keyLeft = keyboard_check(global.input.LEFT)
 var keyRight = keyboard_check(global.input.RIGHT)

@@ -40,3 +40,5 @@ _coyoteTimeTimer = time_source_create(
         _canJump = false;
     }
 );
+
+FadeIn()

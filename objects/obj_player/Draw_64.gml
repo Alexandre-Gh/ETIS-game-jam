@@ -23,3 +23,25 @@ draw_text(tx, ty + 20, score_text);
 draw_set_valign(fa_top);
 draw_set_halign(fa_left);
 draw_set_color(c_white);
+
+
+
+
+var garbage = clamp(global.player.collectedGarbage, 0, 80);
+var garbage_text = "EMPTY";
+if (garbage >= 60) garbage_text = "ALARMING";
+else if (garbage >= 40) garbage_text = "FILTHY";
+else if (garbage >= 20) garbage_text = "DIRTY";
+var gx = global.screen.top_right.x;
+var gy = global.screen.top_right.y + 40;
+draw_set_halign(fa_right);
+draw_set_valign(fa_middle);
+draw_set_color(c_yellow);
+draw_text_transformed(gx, gy - 22, "GARBAGE BAG", 0.65, 0.65, 0);
+draw_set_color(c_black);
+draw_text(gx + 2, gy + 12, garbage_text);
+draw_set_color(c_white);
+draw_text(gx, gy + 10, garbage_text);
+draw_set_valign(fa_top);
+draw_set_halign(fa_left);
+draw_set_color(c_white);

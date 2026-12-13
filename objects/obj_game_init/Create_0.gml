@@ -2,8 +2,8 @@ StartGameSession()
 
 global.flash_instance = noone
 
-var sx = 640;
-var sy = 480;
+var sx = 1280;
+var sy = 960;
 global.screen = {
     size_x : sx,
     size_y : sy,
@@ -57,6 +57,6 @@ LoadSettings()
 global.music_current = noone;
 global.music_channel = -1;
 
-room_goto(room_game)
+room_goto(room_main_menu)
 
 

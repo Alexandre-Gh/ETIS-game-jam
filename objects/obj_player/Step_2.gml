@@ -1,4 +1,6 @@
-CameraPlace(x, y)
+if (_playerState != PLAYER_STATE.HITSTUN) {
+	CameraPlace(x, y)
+}
 
 //sprites
 if (!_isGrounded) {

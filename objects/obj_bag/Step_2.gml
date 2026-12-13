@@ -56,6 +56,22 @@ if (instance_exists(obj_player)) {
 	} else {
 	    image_blend = c_white;
 	}
+	
+	
+	if (obj_player._playerState == PLAYER_STATE.HITSTUN) {
+		if (shake_duration > 0)
+		{
+		    shake_duration--;
+
+		    x = shake_origin_x + random_range(-shake_intensity, shake_intensity);
+		    y = shake_origin_y + random_range(-shake_intensity, shake_intensity);
+		}
+		else
+		{
+		    x = shake_origin_x;
+		    y = shake_origin_y;
+		}
+	}
 } else {
 	instance_destroy();
 }
