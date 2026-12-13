@@ -9,7 +9,7 @@ switch (state)
 			sprite_index = spr_boat_throw
 			shoot_ring = Loop(0.25, 16, function()
 			{
-			    BurstTrash(x - 150, y - 45, 2, 200, 120);
+			    BurstTrash(x - 180, y - 25, 2, 160, 120);
 				PlaySound(snd_trashcan_bump)
 			}, true);
             state = 1;

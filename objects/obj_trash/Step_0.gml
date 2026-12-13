@@ -1,31 +1,55 @@
-
 // Rotation
 image_angle += vx * roll_factor;
 spin *= spin_friction;
 image_angle += spin;
 
 
-// Horizontal movement
-var arrayX = move_and_collide(vx, 0, obj_wall);
-
-if (array_length(arrayX) != 0) {
-    vx = 0;
-}
-
-move_and_collide(vx, 0, obj_trash);
-
-
 // Gravity
 vy += grav;
 
 
-// Vertical movement
-var arrayY = move_and_collide(0, vy, obj_wall);
+// Horizontal movement
+if (vx != 0) {
+    var dir = sign(vx);
+    var remaining = abs(vx);
 
-if (array_length(arrayY) != 0) {
-    vy = 0;
+    while (remaining > 0) {
+        var step = min(1, remaining);
+
+        if (!place_meeting(x + dir * step, y, obj_wall)) {
+            x += dir * step;
+        } else {
+            vx = 0;
+            break;
+        }
+
+        remaining -= step;
+    }
 }
 
+
+// Vertical movement
+if (vy != 0) {
+    var dir = sign(vy);
+    var remaining = abs(vy);
+
+    while (remaining > 0) {
+        var step = min(1, remaining);
+
+        if (!place_meeting(x, y + dir * step, obj_wall)) {
+            y += dir * step;
+        } else {
+            vy = 0;
+            break;
+        }
+
+        remaining -= step;
+    }
+}
+
+
+// Collision with trash (horizontal and vertical)
+move_and_collide(vx, 0, obj_trash);
 move_and_collide(0, vy, obj_trash);
 
 
@@ -70,39 +94,46 @@ if (other_trash != noone && other_trash != id) {
         var px = nx * push;
         var py = ny * push;
 
-        // Push this object, respecting walls
+
+        // Push this object horizontally
         if (!place_meeting(x + px, y, obj_wall)) {
             x += px;
         }
 
+
+        // Push this object vertically
         if (!place_meeting(x, y + py, obj_wall)) {
             y += py;
         }
 
+
         // Push the other object, respecting walls
         if (instance_exists(other_trash)) {
 
+            // Horizontal push
             if (!collision_rectangle(
-    other_trash.bbox_left - px,
-    other_trash.bbox_top,
-    other_trash.bbox_right - px,
-    other_trash.bbox_bottom,
-    obj_wall,
-    true,
-    true
-)) {
+                other_trash.bbox_left - px,
+                other_trash.bbox_top,
+                other_trash.bbox_right - px,
+                other_trash.bbox_bottom,
+                obj_wall,
+                true,
+                true
+            )) {
                 other_trash.x -= px;
             }
 
+
+            // Vertical push
             if (!collision_rectangle(
-    other_trash.bbox_left,
-    other_trash.bbox_top - py,
-    other_trash.bbox_right,
-    other_trash.bbox_bottom - py,
-    obj_wall,
-    true,
-    true
-)) {
+                other_trash.bbox_left,
+                other_trash.bbox_top - py,
+                other_trash.bbox_right,
+                other_trash.bbox_bottom - py,
+                obj_wall,
+                true,
+                true
+            )) {
                 other_trash.y -= py;
             }
         }

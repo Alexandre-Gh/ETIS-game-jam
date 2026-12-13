@@ -7,7 +7,7 @@ if (global.player.collectedGarbage >= 1)
     global.player.currentScore += garbageCount * 100;
 
     var garbage = clamp(garbageCount / 100, 0, 1);
-    var timeBonus = power(garbage, 3) * 350000;
+    var timeBonus = power(garbage, 3) * 150000;
 
     // Queue bonus time globally
     global.pendingTimeBonus += timeBonus;

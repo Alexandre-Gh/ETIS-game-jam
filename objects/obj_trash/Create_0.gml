@@ -2,7 +2,7 @@ vx = lengthdir_x(speed, direction);
 vy = -lengthdir_y(speed, direction);
 
 friction = 0.98;
-grav = 0.5;
+grav = 0.4;
 bounce = 0.4;
 
 spin = 0;
