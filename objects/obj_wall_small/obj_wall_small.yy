@@ -35,5 +35,5 @@
     "path":"sprites/spr_wall_small/spr_wall_small.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

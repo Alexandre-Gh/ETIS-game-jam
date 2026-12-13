@@ -8,7 +8,7 @@ spawn_timer += delta_time / 1000000;
 if (spawn_timer >= spawn_interval) {
     spawn_timer -= spawn_interval;
 
-    Create(obj_plane_trashdrop, x, y);
+    instance_create_layer(x, y, "EventSpawns", obj_plane_trashdrop);
 }
 
 

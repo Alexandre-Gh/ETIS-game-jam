@@ -1,15 +1,26 @@
-event_list = [obj_event_plane];
+event_list = [obj_event_plane_new, obj_event_boat];
+event_name = ["plane", "boat"];
 
 spawn_event = method(self, function() {
-    if (!instance_exists(obj_event)) {
-        var _event = event_list[irandom(array_length(event_list) - 1)];
-        instance_create_layer(0, 0, "Events", _event);
+    if (!instance_exists(obj_event) &&
+        !instance_exists(obj_event_announcement)) {
+
+		var choice = irandom(array_length(event_list) - 1)
+        var _event = event_list[choice];
+
+        var obj = instance_create_layer(
+            0, 0,
+            "Events",
+            obj_event_announcement
+        );
+		obj.event_to_spawn = event_name[choice];
+		obj.event_t = _event
     }
 });
 
 event_timer = time_source_create(
     time_source_game,
-    5,
+    50,
     time_source_units_seconds,
     spawn_event,
     [],
