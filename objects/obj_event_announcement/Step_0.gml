@@ -39,7 +39,7 @@ switch (announcement_state) {
             image_index = 0;
             image_speed = 1;
 
-            PlaySound(snd_car_horn);
+            PlaySound(snd_rimshot);
         }
     }
 

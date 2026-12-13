@@ -23,11 +23,11 @@ draw_text_transformed(cx, cy + 62, "Press \"R\" to restart", 0.8, 0.8, 0);
 
 
 draw_set_color(c_black);
-draw_text_transformed(cx + 2, cy + 64, "Score: " + string(global.player.currentScore), 0.8, 0.8, 0);
+draw_text_transformed(cx + 2, cy + 84, "Score: " + string(scoreFinal), 0.8, 0.8, 0);
 
 
 draw_set_color(c_yellow);
-draw_text_transformed(cx, cy + 62, "Score: " + string(global.player.currentScore), 0.8, 0.8, 0);
+draw_text_transformed(cx, cy + 82, "Score: " + string(scoreFinal), 0.8, 0.8, 0);
 
 
 draw_set_color(c_white);

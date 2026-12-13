@@ -39,13 +39,13 @@ var _w = abs(sprite_width);
 
 
 // Destroy when outside camera
-if (dir == 1 && x > _cx + _cw + _w) {
-    instance_destroy();
-}
+//if (dir == 1 && x > _cx + _cw + _w) {
+//    instance_destroy();
+//}
 
-if (dir == -1 && x < _cx - _w) {
-    instance_destroy();
-}
+//if (dir == -1 && x < _cx - _w) {
+//    instance_destroy();
+//}
 
 // Destroy after flying above camera
 if (y + sprite_height < _cy) {

@@ -37,6 +37,7 @@ _moveX = clamp(_moveX, -_maxSpeed, _maxSpeed)
 
 _moveY += _grav
 if (_jumpBufferTimer > 0 && _canJump) {
+	PlaySound(snd_jump)
     _moveY = -_jumpHeight;
     _canJump = false;
     _jumpBufferTimer = 0;

@@ -31,4 +31,6 @@ if (global.player.collectedGarbage >= 1)
     popup.color = c_white;
 
     global.player.collectedGarbage = 0;
+	PlaySound(snd_cash)
+	PlaySound(snd_timer_up)
 }

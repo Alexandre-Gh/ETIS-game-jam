@@ -1,3 +1,4 @@
+MusicPlay(mus_game)
 enum PLAYER_STATE 
 {
 	NORMAL,

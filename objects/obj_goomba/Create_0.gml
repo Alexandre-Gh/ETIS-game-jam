@@ -6,8 +6,9 @@ max_fall = 6;
 crazy = false
 
 spawn_trash = function() {
+	PlaySound(snd_throw)
 	if (crazy) {
-		BurstTrash(x, y, 3, 90, 60, 7);
+		BurstTrash(x, y, 4, 90, 60, 7);
 	} else {
 		BurstTrash(x, y, 1, 90, 60, 5);
 	}
@@ -15,7 +16,7 @@ spawn_trash = function() {
 
 event_timer = time_source_create(
     time_source_game,
-    5,
+    4,
     time_source_units_seconds,
     spawn_trash,
     [],

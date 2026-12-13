@@ -22,3 +22,7 @@ shake_offset_x = 0;
 shake_offset_y = 0;
 
 announcement_text = "";
+
+depth = -100;
+
+PlaySound(snd_static)

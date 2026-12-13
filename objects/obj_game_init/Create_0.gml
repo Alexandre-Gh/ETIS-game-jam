@@ -1,5 +1,6 @@
 StartGameSession()
 
+
 global.flash_instance = noone
 
 var sx = 1280;
@@ -33,7 +34,6 @@ global.tm_next_id = 0;
 
 
 global.input = {
-    //JUMP : ord("W"),
 	JUMP : vk_space,
 	UP : vk_up,
 	DOWN : vk_down,
@@ -57,6 +57,8 @@ LoadSettings()
 global.music_current = noone;
 global.music_channel = -1;
 
+
+MusicPlay(mus_title)
 room_goto(room_main_menu)
 
 
