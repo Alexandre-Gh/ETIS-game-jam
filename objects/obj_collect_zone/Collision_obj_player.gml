@@ -1,11 +1,26 @@
-if (global.player.collectedGarbage > 5)
+if (global.player.collectedGarbage >= 1)
 {
-	_inside = true
-	global.player.currentScore += global.player.collectedGarbage * 100;
-	global.currentTimer += global.player.collectedGarbage
+    _inside = true;
 
-	var garbage = clamp(global.player.collectedGarbage / 100, 0, 1);
-	global.currentTimer += power(garbage, 4) * 30;
-	
-	global.player.collectedGarbage = 0;
+    var garbageCount = global.player.collectedGarbage;
+
+    global.player.currentScore += garbageCount * 100;
+
+    var garbage = clamp(garbageCount / 100, 0, 1);
+    var timeBonus = power(garbage, 3) * 350000;
+
+    // Queue bonus time globally
+    global.pendingTimeBonus += timeBonus;
+
+    // Time popup
+    var popup = instance_create_layer(x + 30, y - 50, "Instances", obj_floating_text);
+    popup.text = "+" + string(ceil(timeBonus / 1000)) + "s";
+    popup.color = c_yellow;
+
+    // Score popup
+    popup = instance_create_layer(x - 80, y - 100, "Instances", obj_floating_text);
+    popup.text = "+" + string(garbageCount * 100);
+    popup.color = c_white;
+
+    global.player.collectedGarbage = 0;
 }

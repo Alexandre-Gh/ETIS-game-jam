@@ -12,4 +12,4 @@ roll_factor = 5;
 spawn_time = current_time;
 alive_time = 0
 
-sprite_index = choose(spr_trash_can, spr_trash_apple, spr_trash_paper);
+sprite_index = choose(spr_trash_can, spr_trash_apple, spr_trash_paper, spr_trash_conserve, spr_trash_bottle);

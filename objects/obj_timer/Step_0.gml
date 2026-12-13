@@ -3,10 +3,24 @@ var delta = (currentTime - last_time) / 1000;
 
 last_time = currentTime;
 
-// Countdown
-global.currentTimer = max(0, global.currentTimer - delta);
+// Add bonus time gradually
+if (global.pendingTimeBonus > 0)
+{
+    var amountToAdd = min(
+        global.pendingTimeBonus,
+        bonusSpeed * delta
+    );
 
-// Convert to minutes, seconds and milliseconds
+    global.currentTimer += amountToAdd;
+    global.pendingTimeBonus -= amountToAdd;
+}
+else
+{
+    // Normal countdown
+    global.currentTimer = max(0, global.currentTimer - delta);
+}
+
+// Update display
 var total_ms = floor(global.currentTimer);
 
 minutes = floor(total_ms / 60000);
