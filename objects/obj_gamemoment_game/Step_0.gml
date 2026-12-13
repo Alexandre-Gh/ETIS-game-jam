@@ -4,6 +4,10 @@ if (!game_over)
     {
         game_over = true;
         game_over_time = 0;
+		
+		if (global.currentTimer <= 0) {
+			time_over = true	
+		}
 
         alarm[0] = room_speed * 2;
         PlaySound(snd_timebomb_beep);

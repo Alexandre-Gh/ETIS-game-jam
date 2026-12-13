@@ -45,7 +45,7 @@ if (instance_exists(obj_player)) {
 	image_yscale = base_scale_y * stretch + garbageScale;
 	image_angle = (dir * base_rotation) + rotation;
 
-	// red pulse when garbage is between 50 and 100
+	// red between 50 and 100
 	if (garbage >= 20) {
 	    var intensity = clamp((garbage - 20) / 20, 0, 1);
 

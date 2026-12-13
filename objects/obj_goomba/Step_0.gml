@@ -1,5 +1,11 @@
 speed_y = min(speed_y + _gravity, max_fall);
 
+if (crazy) {
+	sprite_index = spr_person_crazy
+} else {
+	sprite_index = spr_person_walk
+}
+
 if (place_meeting(x, y + speed_y, obj_wall)) {
     while (!place_meeting(x, y + sign(speed_y), obj_wall)) {
         y += sign(speed_y);

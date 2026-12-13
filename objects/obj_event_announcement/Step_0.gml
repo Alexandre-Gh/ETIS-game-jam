@@ -31,6 +31,10 @@ switch (announcement_state) {
                 sprite_index = spr_tv_boat;
                 announcement_text = "S.S. Trashboat is coming east!";
             }
+			else if (event_to_spawn == "crazy") {
+                sprite_index = spr_tv_crazy;
+                announcement_text = "Throwing garbage is trending!";
+            }
 
             image_index = 0;
             image_speed = 1;

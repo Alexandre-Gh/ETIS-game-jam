@@ -2,14 +2,14 @@
 if (_playerState != PLAYER_STATE.NORMAL) {
 	return;	
 }
-// CheckInput
+
 var keyLeft = keyboard_check(global.input.LEFT)
 var keyRight = keyboard_check(global.input.RIGHT)
 var keyUp = keyboard_check(global.input.UP)
 var keyDown = keyboard_check(global.input.DOWN)
 var keyJump = keyboard_check_pressed(global.input.JUMP)
 
-// Jump buffer
+//jump buffer
 if (keyJump) {
     _jumpBufferTimer = _jumpBufferTime;
 } else {

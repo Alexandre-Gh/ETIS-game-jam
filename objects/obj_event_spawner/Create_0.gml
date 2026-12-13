@@ -1,5 +1,5 @@
-event_list = [obj_event_plane_new, obj_event_boat];
-event_name = ["plane", "boat"];
+event_list = [obj_event_plane_new, obj_event_boat, obj_event_crazy];
+event_name = ["plane", "boat", "crazy"];
 
 spawn_event = method(self, function() {
     if (!instance_exists(obj_event) &&
@@ -10,7 +10,7 @@ spawn_event = method(self, function() {
 
         var obj = instance_create_layer(
             0, 0,
-            "Events",
+            "EventSpawns",
             obj_event_announcement
         );
 		obj.event_to_spawn = event_name[choice];

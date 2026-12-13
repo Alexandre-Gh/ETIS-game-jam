@@ -1,3 +1,5 @@
+draw_set_font(font_determination_small)
+
 draw_set_color(hovered ? c_gray : c_dkgray);
 draw_rectangle(x, y, x + size, y + size, false);
 
@@ -14,3 +16,5 @@ draw_set_halign(fa_left);
 draw_set_valign(fa_middle);
 draw_text(x + size + 10, y + size/2, label);
 draw_set_valign(fa_top);
+
+draw_set_font(font_determination)
